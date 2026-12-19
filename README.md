@@ -4,6 +4,8 @@ An English text classification demo that runs on your device. Compare a short pa
 
 ## Try the browser demo
 
+**[Open Blog Emotion Lab](https://vamshi0011.github.io/Blog-Emotion-Classification-System/web/)** and select **Good news** or **Complaint** to compare their scores.
+
 [Download the ZIP](https://github.com/vamshi0011/Blog-Emotion-Classification-System/archive/refs/heads/main.zip), extract it and open **web/index.html** in a modern browser. Keep the files in the web folder together. No account, server or API key is needed.
 
 Try these passages, then change a few words and compare the scores.
